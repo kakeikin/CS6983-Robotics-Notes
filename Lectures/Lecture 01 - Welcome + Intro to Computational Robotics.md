@@ -142,7 +142,7 @@ Planning 负责：
 在 slides 的图里，Planning 会生成一条：
 
 - path
-- trajectory
+- trajectory 轨道
 - route
 
 让机器人绕过障碍并到达目标。

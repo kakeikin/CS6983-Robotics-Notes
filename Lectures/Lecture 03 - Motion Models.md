@@ -113,9 +113,9 @@ $$
 因为现实中存在大量误差：
 
 ### Control Error
-- voltage discretization
+- voltage discretization 电压离散化
 - communication lag
-- actuator error
+- actuator error 致动器错误
 
 即：
 
@@ -124,8 +124,8 @@ u_{\text{commanded}} \neq u_{\text{actual}}
 $$
 
 ### Model Error
-- tire deformation
-- wheel imperfections
+- tire deformation 轮胎变形
+- wheel imperfections 车轮缺陷
 - surface differences
 - simplified physics
 
@@ -134,7 +134,7 @@ $$
 
 因此好的 motion model 通常采用：
 
-**simple model + stochasticity**
+**simple model + stochasticity** 随机性
 
 同时还应该：
 - computationally cheap
@@ -147,17 +147,17 @@ $$
 
 ### Kinematic vs Dynamic Model
 
-**Kinematic model**
+**Kinematic model** 运动学模型
 
 描述：
 
 wheel speed → robot velocity
 
-**Dynamic model**
+**Dynamic model** 动态模型
 
 描述：
 
-wheel torque → robot acceleration
+wheel torque 力矩 → robot acceleration
 
 MuSHR 使用 **kinematic model**。
 
